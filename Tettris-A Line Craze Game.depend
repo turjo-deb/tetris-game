@@ -1,0 +1,36 @@
+# depslib dependency file v1.0
+1763315324 source:c:\users\debturjo\desktop\project-tettris\tettris-a line craze game\main.c
+	<stdio.h>
+	<windows.h>
+	<time.h>
+	<string.h>
+	<conio.h>
+	<stdlib.h>
+	<math.h>
+	"login.h"
+
+1763356883 c:\users\debturjo\desktop\project-tettris\tettris-a line craze game\login.h
+
+1763356862 source:c:\users\debturjo\desktop\project-tettris\tettris-a line craze game\login.c
+	<stdio.h>
+	<string.h>
+	"login.h"
+
+1763356661 source:c:\users\debturjo\desktop\project-tettris\tettris-a line craze game\menu.c
+	<stdio.h>
+	<stdlib.h>
+	<windows.h>
+	<conio.h>
+	"menu.h"
+
+1763356664 c:\users\debturjo\desktop\project-tettris\tettris-a line craze game\menu.h
+
+1763136276 source:c:\users\debturjo\desktop\project-tettris\tettris-a line craze game\game.c
+	<stdio.h>
+	<windows.h>
+	<time.h>
+	<string.h>
+	<conio.h>
+	<stdlib.h>
+	<math.h>
+

@@ -1,0 +1,8 @@
+kamrul 100
+milhan 300
+turjo 200
+rafi 500
+mahi 400
+adib 1000
+
+kamrul 0
